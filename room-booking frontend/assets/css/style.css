@@ -1,0 +1,106 @@
+/* ===== GLOBAL ===== */
+body {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-custom {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+    color: #fff !important;
+}
+
+/* ===== CARD ===== */
+.card-modern,
+.login-card,
+.register-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card-modern:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== BUTTON ===== */
+.btn-primary-custom,
+.btn-primary {
+    background: #2563eb;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover,
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* ===== KPI CARD ===== */
+.kpi-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.kpi-card h2 {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* ===== TABLE ===== */
+.table thead {
+    background: #2563eb;
+    color: #fff;
+}
+
+.table {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ===== FORM ===== */
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 0.2rem rgba(37,99,235,0.25);
+}
+
+/* ===== STATUS BADGE ===== */
+.badge-pending {
+    background: #facc15;
+    color: #000;
+}
+
+.badge-approved {
+    background: #22c55e;
+}
+
+.badge-rejected {
+    background: #ef4444;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #0f172a;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    margin-top: 60px;
+}
